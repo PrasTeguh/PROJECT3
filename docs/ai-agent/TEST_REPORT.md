@@ -16,3 +16,17 @@ Mencatat seluruh pemeriksaan dan pengujian yang dilakukan pada proyek (**PRD Par
 - Belum ada padanan state `Dark · Theme Settings · Dark Selected.svg` (hanya `Theme Settings · Light Selected.svg` yang tersedia).
 - Ikon PWA runtime (`192x192`, `512x512`, maskable) belum diekspor ke `assets/icons/`.
 - Belum ada pengujian fungsional/UI/offline aplikasi karena belum ada source code pada Phase 0.
+
+
+## 2026-12-28 — Initial PWA UI Foundation (Implementation Checkpoint)
+
+| Check | Expected | Current Result | Status |
+| :--- | :--- | :--- | :-: |
+| Root entry point | `index.html` exists on `main` | Created and fetched back from GitHub | PASS |
+| PWA shell files | Manifest and service worker exist | Both created; runtime install/offline test not run | PARTIAL |
+| Figma token alignment | UI uses documented palette and theme variants | Core palette and Light/Dark CSS variables applied | PARTIAL |
+| Navigation and static screens | PRD feature pages have working client-side navigation | Hash routes and static demo screens implemented | PENDING RUNTIME QA |
+| Data persistence | Local data survives reload/offline | Demo data is in-memory only; IndexedDB not implemented | NOT IMPLEMENTED |
+| Browser/device QA | No console errors; mobile and desktop layout verified | Not yet executed in a browser/device environment | NOT RUN |
+
+No test is marked PASS unless the result was directly verified. Follow-up validation must cover JavaScript runtime, page transitions, responsive layout, installability, and offline launch.
