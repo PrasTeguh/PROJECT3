@@ -1,8 +1,8 @@
 # Progress — StockMate
 
-- **Current Phase:** Phase 0 — Project Foundation
-- **Current Task:** Menunggu persetujuan keputusan terbuka untuk `TASK-002 — Technical Architecture`
-- **Last Completed Work:** Analisa PRD v3.0, penataan struktur repositori `PROJECT3` sesuai PRD Part 10, pengelompokan 62 SVG Figma ke `foundations/` & `screens/{light,dark}/`, serta inisialisasi 8 dokumen `/docs/ai-agent/`.
+- **Current Phase:** Phase 2 — Frontend Foundation (implementasi awal)
+- **Current Task:** Verifikasi UI PWA awal dan penyempurnaan fondasi frontend.
+- **Last Completed Work:** PWA entry point di root, manifest, service worker, ikon SVG, design tokens berbasis Figma, tema Light/Dark, navigasi halaman, dan layar demo dengan data statis.
 
 ## Task Summary
 
@@ -24,7 +24,7 @@
 3. Penyusunan `TASK-003` (Database Planning / blueprint D1 & IndexedDB).
 
 ## Known Issues
-- Ikon aplikasi PWA runtime (`192x192`, `512x512`, maskable) belum diekspor ke `assets/icons/`.
+- Ikon PWA saat ini berupa SVG scalable; varian PNG 192×192 dan 512×512 belum dibuat.
 - Belum ada file SVG varian `Dark · Theme Settings · Dark Selected.svg` (hanya versi Light Selected yang ada).
 - Pola deployment Cloudflare (`Pages + Functions` vs `Workers Static Assets + API Worker`) belum diputuskan.
 
@@ -53,3 +53,13 @@
 - **Known Issues:** Lihat bagian Known Issues di atas.
 - **Next Task:** `TASK-002 — Technical Architecture`
 - **Commit Reference:** Lihat `git log` terbaru pada branch `main` (commit penataan struktur repositori sesuai PRD).
+
+
+### CHECKPOINT — Initial PWA UI Foundation (2026-12-28)
+- **Implemented:** `index.html`, `manifest.json`, `service-worker.js`, `assets/icons/stockmate.svg`, `src/css/app.css`, `src/js/app.js`, `src/data/demo-data.js`.
+- **UI Scope:** Dashboard, inventory list/detail, add/edit item, stock in/out, transaction history, shopping list, settings, theme settings, expiry, analytics, profile, notifications, backup placeholder.
+- **Design Basis:** Figma StockMate Color Tokens, Typography, Layout Scale, dan layar Light/Dark. Warna inti: `#F5F6F1`, `#22594A`, `#182D27`, `#53685F`, `#DCF6A6`.
+- **Navigation:** Hash-based navigation dan bottom navigation; alur layar dihubungkan berdasarkan struktur fitur PRD. Prototype interaktif Figma belum tersedia di ekspor SVG.
+- **Data:** Static demo data; perubahan selama sesi hanya disimpan di memori browser dan tidak persisten.
+- **Known Limitations:** Belum memakai IndexedDB, belum ada auth/cloud sync, data belum persistent, ikon PNG belum tersedia, dan belum dilakukan browser/device QA.
+- **Validation:** File berhasil dibuat di branch `main`; functional, responsive, installability, dan offline behavior masih menunggu pengujian runtime.
