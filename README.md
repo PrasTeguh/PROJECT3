@@ -7,9 +7,10 @@ Repositori **PROJECT3** untuk pengembangan **StockMate**, sebuah aplikasi **Andr
 
 ## Status Saat Ini
 
-- **Fase Aktif:** Phase 0 — Project Foundation
-- **Status Repositori:** Struktur folder, dokumentasi PRD, hasil analisa PRD, katalog ekspor Figma (62 SVG), dan dokumentasi progres AI Agent (`/docs/ai-agent/`) telah disiapkan.
-- **Implementasi Kode:** Belum dimulai (menunggu persetujuan baseline Phase 0 sesuai PRD Part 12).
+- **Fase Aktif:** Phase 2 — Frontend Foundation (implementasi awal)
+- **Status Repositori:** Fondasi proyek, dokumentasi PRD, 62 ekspor SVG Figma, dan UI PWA awal telah tersedia.
+- **Implementasi UI:** `index.html` di root branch `main`, manifest, service worker, design tokens, theme switcher, navigasi hash, dan layar demo dengan data statis.
+- **Catatan:** Data pada prototipe masih berada di memori sesi; IndexedDB, sinkronisasi, backend, dan pengujian menyeluruh belum diimplementasikan.
 
 ## Technology Stack (Sesuai PRD v3.0)
 
@@ -79,7 +80,7 @@ PROJECT3/
         └── TEST_REPORT.md
 ```
 
-> Catatan: File root aplikasi seperti `index.html`, `manifest.json`, `service-worker.js`, dan `wrangler.jsonc` belum dibuat karena sesuai **PRD Part 12** tahap implementasi dimulai setelah analisa, perencanaan, dan fondasi proyek disetujui.
+> Catatan: `index.html`, `manifest.json`, dan `service-worker.js` kini menjadi entry point PWA awal. `wrangler.jsonc` tetap ditunda sampai pola deployment Cloudflare disepakati.
 
 ## Dokumentasi Penting
 
