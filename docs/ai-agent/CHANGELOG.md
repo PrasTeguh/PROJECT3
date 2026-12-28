@@ -17,3 +17,10 @@ Mencatat perubahan versi, dokumentasi, dan source code pada repositori `PrasTegu
   - 62 file SVG dari `docs/figma-export/assets/` dikelompokkan ke `docs/figma-export/foundations/` (5), `docs/figma-export/screens/light/` (29), dan `docs/figma-export/screens/dark/` (28).
 - **Fixed:** *(belum ada perubahan kode)*
 - **Breaking Changes:** Path `PRD MyStockMate.md` dan `docs/figma-export/assets/*.svg` berpindah ke subfolder terstruktur.
+
+
+### 2026-12-28 — Initial PWA UI Foundation
+- **Added:** Root `index.html`, `manifest.json`, `service-worker.js`, SVG app icon, modular demo data, and mobile-first UI stylesheet.
+- **Added:** Static-data screens for dashboard, inventory, item detail and forms, stock transactions, shopping list, history, settings, theme, expiry, analytics, profile, notifications, and backup placeholder.
+- **Added:** Hash navigation, responsive bottom navigation, Light/Dark theme selection, and app-shell cache.
+- **Notes:** UI content uses demo data. IndexedDB persistence, backend integration, authentication, and complete QA remain out of scope for this initial UI foundation.
