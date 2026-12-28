@@ -1,0 +1,22 @@
+# Environment & secrets
+.dev.vars
+.env
+.env.*
+
+# Cloudflare / Wrangler local artifacts
+.wrangler/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local tooling / temporary files
+node_modules/
+*.log
