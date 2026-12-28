@@ -30,7 +30,7 @@
 
 | Phase | Rentang Task | Status |
 | :--- | :--- | :--- |
-| Phase 2 — Frontend Foundation | `TASK-201` s.d. `TASK-206` | `BACKLOG` |
+| Phase 2 — Frontend Foundation | `TASK-201` s.d. `TASK-206` | `IN_PROGRESS` |
 | Phase 3 — Frontend MVP Modules | `TASK-301` s.d. `TASK-307` | `BACKLOG` |
 | Phase 4 — Backend Foundation | `TASK-401` s.d. `TASK-405` | `BACKLOG` |
 | Phase 5 — Backend Feature Modules | `TASK-501` s.d. `TASK-506` | `BACKLOG` |
