@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#22594a">
+  <meta name="description" content="StockMate — kelola persediaan rumah tangga dengan lebih mudah.">
+  <title>StockMate — Household Inventory</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./assets/icons/stockmate.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/css/app.css">
+  <script>
+    (() => {
+      const saved = localStorage.getItem('stockmate-theme');
+      const theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#/home" aria-label="StockMate Home"><span class="brand-mark">S</span><span>StockMate</span></a>
+      <div class="top-actions">
+        <span class="sync-status"><i class="status-dot"></i><span id="connection-label">Online</span></span>
+        <button class="icon-button" data-go="/notifications" aria-label="Notifications"><span class="icon">♧</span><b class="notification-dot"></b></button>
+        <button class="avatar" data-go="/profile" aria-label="User profile">A</button>
+      </div>
+    </header>
+    <main id="view" class="view" tabindex="-1"></main>
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <a href="#/home" data-nav="home"><span class="nav-icon">⌂</span><span>Home</span></a>
+      <a href="#/inventory" data-nav="inventory"><span class="nav-icon">▤</span><span>Inventory</span></a>
+      <a href="#/shopping" data-nav="shopping"><span class="nav-icon">☷</span><span>Shopping</span></a>
+      <a href="#/history" data-nav="history"><span class="nav-icon">↻</span><span>History</span></a>
+      <a href="#/settings" data-nav="settings"><span class="nav-icon">⚙</span><span>Settings</span></a>
+    </nav>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./src/js/app.js"></script>
+</body>
+</html>
